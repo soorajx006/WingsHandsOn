@@ -1,77 +1,77 @@
-package com.fresco.saga.models;
+package com.wings.hands.on.models;
+
+import org.springframework.data.annotation.Id;
+import jakarta.persistence.Entity;
 
 import java.sql.Date;
 
-import javax.persistence.Entity;
-import javax.persistence.Id;
-
 @Entity
 public class Orders {
-	@Id
-	int orderId;
-	int orderSize;
-	Date orderDate;
-	double orderPrice;
-	String orderOwner;
-	OrderStatus orderStatus;
-	
-	public Orders() {
-		super();
-		this.orderStatus = OrderStatus.PAYMENT_PENDING;
-	}
+    @Id
+    int orderId;
+    int orderSize;
+    Date orderDate;
+    double orderPrice;
+    String orderOwner;
+    OrderStatus orderStatus;
 
-	public int getOrderId() {
-		return orderId;
-	}
+    public Orders() {
+        super();
+        this.orderStatus = OrderStatus.PAYMENT_PENDING;
+    }
 
-	public void setOrderId(int orderId) {
-		this.orderId = orderId;
-	}
+    public int getOrderId() {
+        return orderId;
+    }
 
-	public int getOrderSize() {
-		return orderSize;
-	}
+    public void setOrderId(int orderId) {
+        this.orderId = orderId;
+    }
 
-	public void setOrderSize(int orderSize) {
-		this.orderSize = orderSize;
-	}
+    public int getOrderSize() {
+        return orderSize;
+    }
 
-	public Date getOrderDate() {
-		return orderDate;
-	}
+    public void setOrderSize(int orderSize) {
+        this.orderSize = orderSize;
+    }
 
-	public void setOrderDate(Date orderDate) {
-		this.orderDate = orderDate;
-	}
+    public Date getOrderDate() {
+        return orderDate;
+    }
 
-	public double getOrderPrice() {
-		return orderPrice;
-	}
+    public void setOrderDate(Date orderDate) {
+        this.orderDate = orderDate;
+    }
 
-	public void setOrderPrice(double orderPrice) {
-		this.orderPrice = orderPrice;
-	}
+    public double getOrderPrice() {
+        return orderPrice;
+    }
 
-	public String getOrderOwner() {
-		return orderOwner;
-	}
+    public void setOrderPrice(double orderPrice) {
+        this.orderPrice = orderPrice;
+    }
 
-	public void setOrderOwner(String orderOwner) {
-		this.orderOwner = orderOwner;
-	}
+    public String getOrderOwner() {
+        return orderOwner;
+    }
 
-	public OrderStatus getOrderStatus() {
-		return orderStatus;
-	}
+    public void setOrderOwner(String orderOwner) {
+        this.orderOwner = orderOwner;
+    }
 
-	public void setOrderStatus(OrderStatus orderStatus) {
-		this.orderStatus = orderStatus;
-	}
+    public OrderStatus getOrderStatus() {
+        return orderStatus;
+    }
 
-	@Override
-	public String toString() {
-		return "Orders [orderId=" + orderId + ", orderSize=" + orderSize + ", orderDate=" + orderDate + ", orderPrice="
-				+ orderPrice + ", orderOwner=" + orderOwner + ", orderStatus=" + orderStatus + "]";
-	}
+    public void setOrderStatus(OrderStatus orderStatus) {
+        this.orderStatus = orderStatus;
+    }
+
+    @Override
+    public String toString() {
+        return "Orders [orderId=" + orderId + ", orderSize=" + orderSize + ", orderDate=" + orderDate + ", orderPrice="
+                + orderPrice + ", orderOwner=" + orderOwner + ", orderStatus=" + orderStatus + "]";
+    }
 
 }
